@@ -1,1 +1,1 @@
-![Bala — Data Science and Machine Learning, with a rotating 3D particle knot](./bala.gif)
+![Bala — Artificial Intelligence, Machine Learning, and Python Full Stack Developer. A glowing 3D knot rotates beside the text.](./bala.gif)

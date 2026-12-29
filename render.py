@@ -14,15 +14,16 @@ for i in range(360):
  if u>525 or v<40 or v>285:d.point((u,v),fill=random.choice(['#39537a','#29516c','#747fa9']))
 for radius in [170,207,250]:
  d.ellipse((824-radius,160-radius,824+radius,160+radius),outline='#1e3555')
-for u,v in [(613,115),(986,243),(1014,52),(681,278),(515,73),(330,215)]:
+for u,v in [(613,115),(986,243),(1014,52),(681,278),(515,73),(425,172)]:
  for a,b in [(0,5),(4,0)]:d.line((u-a,v-b,u+a,v+b),'#97dbff')
  d.ellipse((u-1,v-1,u+1,v+1),'white')
 def label(x,y,s,f,size,c):
  d.text((x,y),s,font=ImageFont.truetype('C:/Windows/Fonts/'+f+'.ttf',size),fill=c,anchor='lt')
-label(71,62,'@5598bala','consola',24,'#68e9f4')
-label(64,101,'Bala','segoeuib',126,'#f2f8ff')
-label(72,235,'Data Science  /  Machine Learning','consola',24,'#bbcbe9')
-d.rounded_rectangle((338,183,378,194),3,'#5af1dd')
+label(71,46,'@5598bala','consola',24,'#68e9f4')
+label(64,85,'Bala','segoeuib',126,'#f2f8ff')
+label(72,213,'Artificial Intelligence / Machine Learning','consola',23,'#bbcbe9')
+label(72,248,'Python Full Stack Developer','consola',23,'#bbcbe9')
+d.rounded_rectangle((338,167,378,178),3,'#5af1dd')
 t=np.linspace(0,2*pi,260,endpoint=False)
 curve=np.stack([np.sin(t)+2*np.sin(2*t),np.cos(t)-2*np.cos(2*t),-np.sin(3*t)],1)
 T=np.roll(curve,-1,0)-np.roll(curve,1,0)
